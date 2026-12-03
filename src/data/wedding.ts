@@ -32,18 +32,18 @@ type WeddingDetails = {
 }
 
 const jasminePhoto = { src: '/images/wedding-jasmine.webp', thumbnail: '/images/wedding-jasmine-640.webp', width: 1280, height: 853 }
-const mainDate = '2027-03-08'
+const mainDate = '2027-01-08'
 
 // Add confirmed ceremony times here when available.
 export const wedding: WeddingDetails = {
   siteUrl: 'https://trusty-saddle-6sbf.here.now/',
-  groom: { name: 'មាស កក្កដា', shortName: 'កក្កដា' },
-  bride: { name: 'ហេង ស្សាវរី', shortName: 'ស្សាវរី' },
+  groom: { name: 'សា សេក', shortName: 'សេក' },
+  bride: { name: 'សាន ស៊ីវម៉ី', shortName: 'ស៊ីវម៉ី' },
   mainDate,
   programme: [
     {
-      date: '2027-03-07',
-      lunarDate: '១៤រោច ខែមាឃ ឆ្នាំមមី អដ្ឋស័ក ព.ស. ២៥៧០',
+      date: '2027-01-07',
+      lunarDate: 'ថ្ងៃព្រហស្បតិ៍ ១៤រោច ខែមិគសិរ ឆ្នាំមមី អដ្ឋស័ក ព.ស. ២៥៧០',
       title: 'ពិធីសូត្រមន្តចម្រើនមង្គល',
       motif: 'blessing',
       rituals: [
@@ -54,7 +54,7 @@ export const wedding: WeddingDetails = {
     },
     {
       date: mainDate,
-      lunarDate: '១កើត ខែផល្គុន ឆ្នាំមមី អដ្ឋស័ក ព.ស. ២៥៧០',
+      lunarDate: 'ថ្ងៃសុក្រ១កើត ខែបុស្ស ឆ្នាំមមី អដ្ឋស័ក ព.ស. ២៥៧០',
       title: 'ពិធីមង្គលអាពាហ៍ពិពាហ៍',
       motif: 'procession',
       rituals: [
@@ -67,9 +67,9 @@ export const wedding: WeddingDetails = {
     },
   ],
   venue: {
-    name: 'ភូមិព្រែកប៉ុល',
-    locality: 'ឃុំបន្ទាយដែក ស្រុកកៀនស្វាយ ខេត្តកណ្ដាល',
-    coordinates: { lat: 11.454986, lng: 105.163539 },
+    name: 'ភូមិចំបក់',
+    locality: 'ឃុំចុងអំពិល ស្រុកកញ្ជ្រៀច ខេត្តព្រៃវែង',
+    coordinates: { lat: 11.6697622, lng: 105.4257424 },
   },
   media: {
     shareImage: { src: '/images/wedding-share.jpg', width: 1200, height: 630 },
