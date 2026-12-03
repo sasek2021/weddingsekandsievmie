@@ -1,0 +1,51 @@
+@import 'tailwindcss';
+
+@font-face {
+  font-family: 'Kantumruy Pro Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 700;
+  src: url('@fontsource-variable/kantumruy-pro/files/kantumruy-pro-khmer-wght-normal.woff2') format('woff2');
+  unicode-range: U+1780-17FF, U+19E0-19FF, U+200C-200D, U+25CC;
+}
+
+:root {
+  font-family: 'Kantumruy Pro Variable', sans-serif;
+  color: #f3e6cc;
+  background: #141811;
+  color-scheme: dark;
+  font-synthesis: none;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  --cream: #f3e6cc;
+  --gold: #d8bb83;
+  --muted: #c2ac84;
+  --khmer-heading: 'Moul', 'Kantumruy Pro Variable', sans-serif;
+  --khmer-logo: 'Moulpali', 'Kantumruy Pro Variable', sans-serif;
+  --foil: linear-gradient(105deg, #b98c52 2%, #e8c990 28%, #fff0c3 46%, #d2a76b 69%, #e5c88c 91%);
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+}
+
+html,
+body,
+#root { margin: 0; min-height: 100%; }
+
+body { min-width: 0; }
+button { cursor: pointer; }
+button:disabled { cursor: default; }
+button:focus-visible, a:focus-visible { outline: 2px solid #f5d797; outline-offset: 5px; }
+button, a { -webkit-tap-highlight-color: transparent; }
+:lang(km) { letter-spacing: normal; }
+p, h1 { margin: 0; }
+
+.foil {
+  color: var(--cream);
+  padding-block: .3em .2em;
+}
+
+@supports (background-clip: text) {
+  .foil { background: var(--foil); background-clip: text; color: transparent; }
+}
