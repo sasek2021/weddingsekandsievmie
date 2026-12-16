@@ -19,8 +19,9 @@ export default defineConfig({
     transformIndexHtml(html) {
       const { siteUrl, groom, bride, media: { shareImage, portrait } } = wedding
       const names = `${groom.name} និង ${bride.name}`
+      const guestName = `គ្រូចំរើន`
       const title = `${names} · ${copy.invitationLabel}`
-      const description = `${copy.invite} · ${khmerWeddingDate}`
+      const description = `${copy.invite} ${guestName} · ${khmerWeddingDate}`
       const imageUrl = new URL(shareImage.src, siteUrl).href
       const imageAlt = `${copy.invitationLabel} · ${names} · ${khmerWeddingDate} · ${copy.portrait}`
       const tags: HtmlTagDescriptor[] = [
