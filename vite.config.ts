@@ -46,8 +46,8 @@ export default defineConfig({
           // 'twitter:image': imageUrl,
           // 'twitter:image:alt': imageAlt,
         }),
-        { tag: 'link', attrs: { rel: 'preload', as: 'image', href: '/images/paper-grain.webp' } },
-        { tag: 'link', attrs: { rel: 'preload', as: 'image', href: portrait.mobile, media: portraitMobileMedia, fetchpriority: 'high' } },
+        // { tag: 'link', attrs: { rel: 'preload', as: 'image', href: '/images/paper-grain.webp' } },
+        // { tag: 'link', attrs: { rel: 'preload', as: 'image', href: portrait.mobile, media: portraitMobileMedia, fetchpriority: 'high' } },
         { tag: 'link', attrs: { rel: 'preload', as: 'image', imagesrcset: portraitSrcSet, imagesizes: '100vw', media: `not all and ${portraitMobileMedia}`, fetchpriority: 'high' } },
       ]
       return {
