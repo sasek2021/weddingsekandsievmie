@@ -36,7 +36,7 @@ const mainDate = '2027-01-08'
 
 // Add confirmed ceremony times here when available.
 export const wedding: WeddingDetails = {
-  siteUrl: 'https://weddingsekandsievmie.vercel.app/',
+  siteUrl: '',
   groom: { name: 'សា សេក', shortName: 'សេក' },
   bride: { name: 'សាន ស៊ីវម៉ី', shortName: 'ស៊ីវម៉ី' },
   mainDate,
