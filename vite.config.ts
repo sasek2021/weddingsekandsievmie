@@ -31,6 +31,8 @@ export default defineConfig({
           'og:title': title,
           'og:description': description,
           'og:url': siteUrl,
+          'og:image': imageUrl,
+          'og:image:secure_url': imageUrl,
           'og:image:type': 'image/jpeg',
           'og:image:width': String(shareImage.width),
           'og:image:height': String(shareImage.height),
