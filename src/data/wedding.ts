@@ -72,7 +72,7 @@ export const wedding: WeddingDetails = {
     coordinates: { lat: 11.6697622, lng: 105.4257424 },
   },
   media: {
-    shareImage: { src: '/images/wedding-share.jpeg', width: 1200, height: 630 },
+    shareImage: { src: '/images/wedding-share.jpg', width: 1200, height: 630 },
     portrait: {
       small: '/images/wedding-hero-640.webp',
       medium: '/images/wedding-hero-1280.webp',
