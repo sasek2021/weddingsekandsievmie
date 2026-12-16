@@ -151,10 +151,10 @@ function ShareModal({ guest, onClose, onCopied, onConfirmed, busy }: {
         <div className="invitation-link"><span>{guest.invitationUrl}</span><button className="text-action" type="button" onClick={onCopied}>Copy link</button></div>
         <div className="share-options">
           <a className="admin-primary" href={telegramUrl} target="_blank" rel="noreferrer" onClick={() => setConfirming(true)}>Open Telegram</a>
-          <button className="admin-secondary" type="button" onClick={share}>Share…</button>
+          <button className="admin-secondary" type="button" onClick={share} aria-describedby="messenger-share-note">Choose Messenger</button>
           <button className="admin-secondary" type="button" onClick={() => setConfirming(true)}>I sent it</button>
         </div>
-        <p className="share-note">Telegram opens in a new tab. Confirm above after you finish sending.</p>
+        <p className="share-note" id="messenger-share-note">Telegram opens directly. Choose Messenger from your device&apos;s share options when available; otherwise, copy the link and paste it into Messenger.</p>
       </section>
     </div>
   )
