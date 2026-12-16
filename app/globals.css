@@ -1,0 +1,8 @@
+.invitation-error { display: grid; min-height: 100svh; place-items: center; padding: 24px; background: #141811; color: #f3e6cc; text-align: center; }
+.invitation-error-card { width: min(100%, 520px); padding: clamp(24px, 6vw, 48px); border: 1px solid color-mix(in srgb, #d8bb83 48%, transparent); background: color-mix(in srgb, #141811 92%, #d8bb83); }
+.invitation-error-mark { display: grid; width: 54px; height: 54px; place-items: center; margin: 0 auto 18px; border: 1px solid #d8bb83; border-radius: 50%; color: #d8bb83; font: 400 25px/1 'Moulpali', serif; }
+.invitation-error-kicker { color: #d8bb83; font: 600 10px/1.5 'Kantumruy Pro Variable', sans-serif; letter-spacing: .16em; }
+.invitation-error-card h1 { margin: 8px 0; color: #f3e6cc; font: 400 clamp(20px, 4vw, 28px)/1.8 'Moul', serif; }
+.invitation-error-card > p:not(.invitation-error-mark):not(.invitation-error-kicker) { color: #c2ac84; font: 400 14px/1.75 'Kantumruy Pro Variable', sans-serif; }
+.invitation-error-card a { display: inline-block; margin-top: 19px; padding: 9px 13px; border: 1px solid #d8bb83; color: #f3e6cc; font: 500 12px/1.5 'Kantumruy Pro Variable', sans-serif; text-decoration: none; }
+.invitation-error-card a:focus-visible { outline: 2px solid #d8bb83; outline-offset: 3px; }

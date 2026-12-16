@@ -1,5 +1,5 @@
-import { copy } from './i18n.js'
-import { wedding } from './wedding.js'
+import { copy } from './i18n'
+import { wedding } from './wedding'
 
 const locale = 'km-KH'
 const number = new Intl.NumberFormat(locale, { numberingSystem: 'khmr', useGrouping: false })

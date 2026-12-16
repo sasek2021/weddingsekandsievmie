@@ -1,4 +1,4 @@
-import { weddingGallery, type GalleryPhoto } from './gallery.js'
+import { weddingGallery, type GalleryPhoto } from './gallery'
 
 type Person = { name: string; shortName: string; parents?: { father: string; mother: string } }
 type ImageAsset = { src: string; width: number; height: number }
