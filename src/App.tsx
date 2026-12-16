@@ -39,7 +39,7 @@ function Picture({ detail }: { detail: boolean }) {
   )
 }
 
-function App() {
+function App({ guestName }: { guestName?: string } = {}) {
   const [view, setView] = useState<View>('envelope')
   const [playing, setPlaying] = useState(false)
   const [sections, setSections] = useState<SectionsView | 'unavailable' | null>(null)
@@ -220,7 +220,7 @@ function App() {
               <NameMark variant="cover" />
               <Thread className="cover-thread" />
               <div className="cover-details">
-                <p className="cover-invite">{copy.invite}</p>
+                <p className="cover-invite">{guestName ? `សូមគោរពអញ្ជើញ លោក/លោកស្រី ${guestName} ចូលរួមពិធីមង្គលការរបស់យើងខ្ញុំ។` : copy.invite}</p>
                 <time className="cover-date" dateTime={wedding.mainDate}>{khmerWeddingDate}</time>
                 {wedding.lunarDate && <p>{wedding.lunarDate}</p>}
               </div>

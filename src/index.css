@@ -1,5 +1,12 @@
 @import 'tailwindcss';
 
+@theme inline {
+  --color-background: #141811;
+  --font-sans: 'Kantumruy Pro Variable', sans-serif;
+  --font-serif: 'Moul', serif;
+  --font-mono: 'Geist Mono', monospace;
+}
+
 @font-face {
   font-family: 'Kantumruy Pro Variable';
   font-style: normal;
